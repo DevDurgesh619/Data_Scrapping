@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "uploadProperties.js", "models/Property.js"  ],
   "exclude": ["node_modules"]
 }
