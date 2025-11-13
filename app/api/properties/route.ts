@@ -1,10 +1,10 @@
 import { NextResponse } from "next/server";
-import {connectDB} from "@/lib/mongo";
+import { connectToDatabase } from "@/lib/mongo";
 import Property from "@/models/Property";
 
 export async function GET() {
   try {
-    await connectDB();
+     await connectToDatabase();
     const properties = await Property.find({});
     return NextResponse.json(properties);
   } catch (error) {
